@@ -1,0 +1,272 @@
+/* Component-specific styles */
+
+/* Navbar styles */
+.navbar {
+  @apply bg-white shadow-sm border-b border-gray-200;
+}
+
+.dark .navbar {
+  @apply bg-gray-800 border-gray-700;
+}
+
+.navbar-brand {
+  @apply text-xl font-bold text-gray-900;
+}
+
+.dark .navbar-brand {
+  @apply text-gray-100;
+}
+
+/* Sidebar styles */
+.sidebar {
+  @apply bg-white border-r border-gray-200;
+}
+
+.dark .sidebar {
+  @apply bg-gray-800 border-gray-700;
+}
+
+.sidebar-link {
+  @apply flex items-center px-4 py-2 text-sm font-medium text-gray-700 rounded-md hover:bg-gray-100 hover:text-gray-900 transition-colors;
+}
+
+.dark .sidebar-link {
+  @apply text-gray-300 hover:bg-gray-700 hover:text-gray-100;
+}
+
+.sidebar-link.active {
+  @apply bg-blue-50 text-blue-700 border-r-2 border-blue-700;
+}
+
+.dark .sidebar-link.active {
+  @apply bg-blue-900 text-blue-200 border-blue-500;
+}
+
+/* Card styles */
+.dashboard-card {
+  @apply bg-white rounded-lg shadow p-6;
+}
+
+.dark .dashboard-card {
+  @apply bg-gray-800;
+}
+
+.stat-card {
+  @apply bg-gradient-to-r from-blue-500 to-blue-600 text-white rounded-lg p-6;
+}
+
+.stat-card.success {
+  @apply from-green-500 to-green-600;
+}
+
+.stat-card.warning {
+  @apply from-yellow-500 to-yellow-600;
+}
+
+.stat-card.danger {
+  @apply from-red-500 to-red-600;
+}
+
+/* Form styles */
+.form-group {
+  @apply mb-4;
+}
+
+.form-label {
+  @apply block text-sm font-medium text-gray-700 mb-1;
+}
+
+.dark .form-label {
+  @apply text-gray-300;
+}
+
+.form-input {
+  @apply w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors;
+}
+
+.dark .form-input {
+  @apply bg-gray-700 border-gray-600 text-gray-100 placeholder-gray-400;
+}
+
+.form-input.error {
+  @apply border-red-500 focus:ring-red-500 focus:border-red-500;
+}
+
+.form-error {
+  @apply mt-1 text-sm text-red-600;
+}
+
+.dark .form-error {
+  @apply text-red-400;
+}
+
+/* Button styles */
+.btn {
+  @apply inline-flex items-center justify-center px-4 py-2 text-sm font-medium rounded-md transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2;
+}
+
+.btn:disabled {
+  @apply opacity-50 cursor-not-allowed;
+}
+
+.btn-primary {
+  @apply bg-blue-600 hover:bg-blue-700 text-white focus:ring-blue-500;
+}
+
+.btn-secondary {
+  @apply bg-gray-600 hover:bg-gray-700 text-white focus:ring-gray-500;
+}
+
+.btn-success {
+  @apply bg-green-600 hover:bg-green-700 text-white focus:ring-green-500;
+}
+
+.btn-danger {
+  @apply bg-red-600 hover:bg-red-700 text-white focus:ring-red-500;
+}
+
+.btn-outline {
+  @apply border border-gray-300 bg-white hover:bg-gray-50 text-gray-700 focus:ring-gray-500;
+}
+
+.dark .btn-outline {
+  @apply border-gray-600 bg-gray-800 hover:bg-gray-700 text-gray-300;
+}
+
+/* Table styles */
+.data-table {
+  @apply min-w-full divide-y divide-gray-200;
+}
+
+.dark .data-table {
+  @apply divide-gray-700;
+}
+
+.data-table th {
+  @apply px-6 py-3 bg-gray-50 text-left text-xs font-medium text-gray-500 uppercase tracking-wider;
+}
+
+.dark .data-table th {
+  @apply bg-gray-800 text-gray-400;
+}
+
+.data-table td {
+  @apply px-6 py-4 whitespace-nowrap text-sm text-gray-900;
+}
+
+.dark .data-table td {
+  @apply text-gray-100;
+}
+
+.data-table tr:hover {
+  @apply bg-gray-50;
+}
+
+.dark .data-table tr:hover {
+  @apply bg-gray-700;
+}
+
+/* Modal styles */
+.modal-overlay {
+  @apply fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50;
+}
+
+.modal-content {
+  @apply bg-white rounded-lg shadow-xl max-w-md w-full mx-4;
+}
+
+.dark .modal-content {
+  @apply bg-gray-800;
+}
+
+.modal-header {
+  @apply px-6 py-4 border-b border-gray-200;
+}
+
+.dark .modal-header {
+  @apply border-gray-700;
+}
+
+.modal-title {
+  @apply text-lg font-medium text-gray-900;
+}
+
+.dark .modal-title {
+  @apply text-gray-100;
+}
+
+.modal-body {
+  @apply px-6 py-4;
+}
+
+.modal-footer {
+  @apply px-6 py-4 border-t border-gray-200 flex justify-end space-x-3;
+}
+
+.dark .modal-footer {
+  @apply border-gray-700;
+}
+
+/* Loading states */
+.loading-skeleton {
+  @apply animate-pulse bg-gray-200 rounded;
+}
+
+.dark .loading-skeleton {
+  @apply bg-gray-700;
+}
+
+/* Status badges */
+.status-badge {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+
+.status-scheduled {
+  @apply bg-blue-100 text-blue-800;
+}
+
+.status-confirmed {
+  @apply bg-green-100 text-green-800;
+}
+
+.status-completed {
+  @apply bg-gray-100 text-gray-800;
+}
+
+.status-cancelled {
+  @apply bg-red-100 text-red-800;
+}
+
+.status-pending {
+  @apply bg-yellow-100 text-yellow-800;
+}
+
+.status-paid {
+  @apply bg-green-100 text-green-800;
+}
+
+.status-overdue {
+  @apply bg-red-100 text-red-800;
+}
+
+/* Responsive utilities */
+@media (max-width: 768px) {
+  .mobile-hidden {
+    @apply hidden;
+  }
+
+  .mobile-full {
+    @apply w-full;
+  }
+}
+
+/* Print styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  .print-break {
+    page-break-before: always;
+  }
+}
