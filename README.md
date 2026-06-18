@@ -2,11 +2,11 @@
 
 A comprehensive web-based application for managing car repair garage operations, built with modern technologies and best practices.
 
-## 🚗 Overview
+##  Overview
 
 The Car Repair Garage Management System is designed to streamline garage operations by providing tools for customer management, appointment scheduling, service tracking, invoicing, and reporting. The system offers both a customer-facing website and a powerful admin dashboard for garage staff.
 
-## ✨ Features
+## Features
 
 ### Customer Management
 - Customer profile management with contact information
@@ -69,7 +69,7 @@ The Car Repair Garage Management System is designed to streamline garage operati
 - **ESLint** - Code linting
 - **Prettier** - Code formatting
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 car-repair-garage/
@@ -106,7 +106,7 @@ car-repair-garage/
 └── docker/                 # Docker configuration
 ```
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 - Node.js 16.x or higher
@@ -171,7 +171,7 @@ After seeding the database, use these credentials:
 - **Employee:** employee@garage.com / password
 - **Customer:** customer@garage.com / password
 
-## 📖 Documentation
+##  Documentation
 
 ### For Users
 - [Getting Started Guide](docs/user_guide/getting_started.md)
@@ -188,7 +188,7 @@ After seeding the database, use these credentials:
 - [Deployment Guide](docs/setup/deployment.md)
 - [Database Setup](docs/setup/database_setup.md)
 
-## 🔧 Configuration
+##  Configuration
 
 ### Environment Variables
 
@@ -222,7 +222,7 @@ VITE_API_URL=http://localhost:3001/api
 VITE_APP_NAME=Car Repair Garage
 ```
 
-## 🧪 Testing
+## Testing
 
 ### Backend Tests
 ```bash
@@ -241,7 +241,7 @@ npm test
 npm run test:e2e
 ```
 
-## 🚢 Deployment
+## Deployment
 
 ### Development
 ```bash
@@ -270,7 +270,7 @@ npm start
 docker-compose up -d
 ```
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
@@ -288,14 +288,14 @@ docker-compose up -d
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - React community for excellent documentation
 - Express.js team for the robust framework
 - MySQL team for the reliable database
 - All contributors and users
 
-## 📞 Support
+## Support
 
 - **Issues**: [GitHub Issues](https://github.com/your-username/car-repair-garage/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/your-username/car-repair-garage/discussions)
@@ -323,4 +323,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Made with ❤️ for car repair garages everywhere**
+**Made with for car repair garages everywhere**
